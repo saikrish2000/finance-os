@@ -1,0 +1,32 @@
+spring:
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://postgres:5432/financeos}
+    username: ${SPRING_DATASOURCE_USERNAME:financeos}
+    password: ${SPRING_DATASOURCE_PASSWORD:financeos}
+  jpa:
+    show-sql: false
+
+logging:
+  level:
+    com.financeos: INFO
+    org.springframework.security: WARN
+
+springdoc:
+  swagger-ui:
+    enabled: false
+  api-docs:
+    enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+
+app:
+  cors:
+    allowed-origins:
+      - ${APP_CORS_ORIGIN:http://localhost:3000}

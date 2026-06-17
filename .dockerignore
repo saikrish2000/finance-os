@@ -1,0 +1,11 @@
+**/.git
+**/node_modules
+**/dist
+**/target
+**/.env
+**/.env.local
+**/*.md
+!README.md
+.github
+docs
+.cursor
